@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <b><a href="LIVE_DEMO_URL">▶ Try the live demo</a></b>
+  <b><a href="https://spamguard-mcr9.onrender.com">▶ Try the live demo</a></b>
 </p>
 
 ---
@@ -89,8 +89,7 @@ Email text ──► Feature extraction (57 Spambase features)
 **Requirements:** JDK 11 or newer. `weka.jar` (Weka 3.9.6, the version the model was saved with) is included in the repository.
 
 1. Clone or download this repository.
-2. **Web app:** double-click `web-app/run_web.bat`. Your browser opens at `http://localhost:8080`.
-   **Desktop app:** double-click `desktop-app/run.bat`.
+2. Double-click `web-app/run_web.bat`. Your browser opens at `http://localhost:8080`.
 
 On macOS or Linux:
 
@@ -111,9 +110,6 @@ java -cp ../weka.jar:. SpamServer
 │   ├── index.html        web interface
 │   ├── logo-*.png
 │   └── run_web.bat
-├── desktop-app/
-│   ├── SpamApp.java      Java Swing version of the interface
-│   └── run.bat
 └── docs/
     └── screenshot.png
 ```
@@ -126,7 +122,7 @@ java -cp ../weka.jar:. SpamServer
 
 ## Deployment
 
-The live demo runs on [Railway](https://railway.com) from the `Dockerfile` in this repository. The server reads the `PORT` environment variable when it is set, and otherwise runs locally on port 8080.
+The live demo runs on [Render](https://render.com) (free plan) from the `Dockerfile` in this repository. The server reads the `PORT` environment variable when it is set, and otherwise runs locally on port 8080. On the free plan the service sleeps when idle, so the first visit can take up to a minute.
 
 ## Credits
 
