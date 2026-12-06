@@ -1,0 +1,8 @@
+# compiled Java
+*.class
+
+# local files
+Claude outputs/
+*.docx
+~$*
+README.txt
