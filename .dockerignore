@@ -1,0 +1,7 @@
+*.class
+desktop-app/
+docs/
+Claude outputs/
+*.docx
+~$*
+README.txt
